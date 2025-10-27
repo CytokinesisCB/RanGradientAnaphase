@@ -1,0 +1,3 @@
+This code is meant to be run on MATLAB 2025a with the PDE toolbox.
+This code has the geometric parameter and initial conditions of an anaphase HeLa cell. You can change the appropriate parameters to predict the Ran-gradient in other cell types.
+At the end, you can decide which species (Ran-GTP, Ran-free importin, etc..) you want to plot.
